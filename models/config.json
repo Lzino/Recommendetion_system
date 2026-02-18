@@ -1,0 +1,50 @@
+{
+  "model_version": "1.0.0",
+  "created_at": "2026-02-18T23:54:27.043859",
+  "user_segmentation": {
+    "model_type": "KMeans",
+    "n_clusters": 4,
+    "features": [
+      "total_clicks",
+      "total_purchases",
+      "total_wishlist",
+      "total_cart",
+      "avg_price",
+      "avg_discount_rate",
+      "click_to_purchase_rate"
+    ],
+    "random_state": 42,
+    "n_init": 10
+  },
+  "review_clustering": {
+    "model_type": "TF-IDF + KMeans",
+    "n_clusters": 5,
+    "tfidf_max_features": 3000,
+    "random_state": 42,
+    "n_init": 10
+  },
+  "item_embedding": {
+    "embedding_dim": 64,
+    "n_products": 33098
+  },
+  "user_embedding_weights": {
+    "purchased": 5,
+    "carted": 3,
+    "wishlisted": 2,
+    "clicked": 1
+  },
+  "ranking_features": [
+    "age",
+    "gender",
+    "segment",
+    "click_to_purchase_rate",
+    "category",
+    "price_discount",
+    "discount_rate",
+    "fulfillment_type",
+    "shipping_days",
+    "is_advertisement",
+    "rating",
+    "count"
+  ]
+}
